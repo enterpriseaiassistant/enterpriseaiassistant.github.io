@@ -15,7 +15,7 @@ Four prototypes that work together across enterprise support and automation: the
 | Onboarding Assistant | Guides users through setup steps and required policies so onboarding is completed in a structured, consistent way. | [onboarding-assistant.html](onboarding-assistant.html) |
 | Ticket Intake Automation | Reads incoming emails, classifies issues, routes requests to Jira or ServiceNow, and automates ticket creation, notification, and assignment. | [ticket-intake-automation.html](ticket-intake-automation.html) |
 
-Each prototype page covers the problem, the solution, the technology stack and integration approach, and use case and architecture diagrams. The Enterprise Assistant and Onboarding Assistant pages link to working demos.
+Each prototype page covers the problem, the solution, the technology stack and integration approach, and use case and architecture diagrams. Live demos are available on request.
 
 ## How the site is built
 
